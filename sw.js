@@ -1,6 +1,6 @@
 // Guarda só a "casca" do Painel RV (tela de abertura e ícones). Os dados nunca ficam no celular.
-const CACHE = 'painel-rv-v6';
-const ARQUIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png?v=8', 'icon-512.png?v=8'];
+const CACHE = 'painel-rv-v7';
+const ARQUIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icon-192.png?v=9', 'icon-512.png?v=9'];
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ARQUIVOS)));
